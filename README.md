@@ -24,15 +24,15 @@ I'm Umair — Security Architect and Software Engineer building secure infrastru
 
 - 8+ years of professional experience across Security, backend, frontend, cloud infrastructure and automation.
 
-- 🔭 Currently working as a Security Software Engineer at Motive — building secure AWS and Microsoft 365 Cloud infrastructures and internal web apps.
+- 🔭 Currently working as a Senior Security Software Engineer — building secure automations around AWS, Azure Cloud infrastructures and internal apps.
 
-- 🛠️ I build with: AWS, Node.js, React.js, Next.js, TypeScript, PostgreSQL, DynamoDB, Docker, Kubernetes, Terraform
+- 🛠️ My Tech Stack: AWS, Azure, Node.js, React.js, Next.js, TypeScript, PostgreSQL, DynamoDB, Docker, Kubernetes, Terraform
 
 - ☁️ Cloud & DevOps: AWS (ECS, Lambda, SQS, DynamoDB, IAM, CloudWatch), CI/CD pipelines, Infrastructure as Code, microservices architecture
 
 - 🤖 AI-Augmented Development: AI Agents, Claude AI, MCP Servers, Prompt Engineering, GitHub Copilot
 
-- 🔐 Security: Certified Ethical Hacker (CEH), cloud security, threat modeling, ISO 27001, NIST CSF
+- 🔐 Security: AI Security, Cloud security, Vulnerability management, threat modeling, CrowdStrike Falcon, ISO 27001, NIST CSF
 
 - :zap: In my free time, I love to write tech articles and guides on my Blog [(HelpMeGeek.com)](https://www.helpmegeek.com/).
 
